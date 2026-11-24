@@ -1,4 +1,5 @@
 ## Hi there, My name is Ugne 👋
+## I’m currently working on improving my coding skills
 
 <!--
 **Ugne000/Ugne000** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
